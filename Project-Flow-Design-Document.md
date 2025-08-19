@@ -88,10 +88,10 @@ This is the Dashboard for the chairman of the department to see an overview of t
 ## 2. Request Room Allotment
 - **Trigger:** User clicks "Request Room".  
 - **Flow:**
-  - User selects hall and room preference (single/double, AC/non-AC, price range).  
-  - System checks **availability**.  
-  - Request stored as **pending approval** by admin/hall manager.  
-  - User gets confirmation message/email.  
+*   - User selects hall and room preference (single/double, AC/non-AC, price range).  
+*   - System checks **availability**.  
+*   - Request stored as **pending approval** by admin/hall manager.  
+*   - User gets confirmation message/email.  
 - **Rules Needed:** No double booking, prioritization rules.  
 
 ## 3. Request Room Change
