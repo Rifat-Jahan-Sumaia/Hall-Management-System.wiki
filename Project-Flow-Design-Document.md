@@ -1,4 +1,3 @@
-Contents to be added.
 
 # Title and Team Details
 ***
@@ -20,7 +19,7 @@ Jahangirnagar University, Bangladesh
 
 # Overview of the project
 
-##HallMate – Integrated Hall Management and Allocation System
+## HallMate – Integrated Hall Management and Allocation System
 
 **The Hall Management System (HMS)**is a comprehensive software solution developed to efficiently manage student accommodations, hall-related activities, financial transactions, events, and various administrative operations within an educational or institutional setting.
 
@@ -65,17 +64,23 @@ The system is designed to serve multiple user groups—students, staff, and admi
 - Profile management and secure logout.
 
 ---
-![Kanban Board](resources/images/kanban.jpg)
 # Project Flow Screen and Flow
-![Project Flow Teacher](resources/images/project_flow.png "Project Flow from Teacher's Perspective")
+![Project Flow Teacher](assets/flow.jpg "Project Flow from Teacher's Perspective")
 
 
 # User Interface
 
-[[assets/UI.png]]
-This is the Dashboard for the chairman of the department to see an overview of the all active semesters in the department.
+[[assets/UI_1.png]]
+This is the student dashboard.
 
-# Hall/Hostel Management System – Functional Flows
+[[assets/UI_2.png]]
+This is the student fee module page.
+
+[[assets/UI_3.png]]
+This is the student room module page.
+[[assets/event.png]]
+
+# Hall/Hostel Management System – Functional Usage
 
 ## 1. Login
 - **Trigger:** User enters email/ID and password.  
@@ -196,5 +201,5 @@ This is the Dashboard for the chairman of the department to see an overview of t
 # Assets
 
 * Logo of the Application
-[[assets/logo.png]]
-* Background image for kanban board
+[[assets/logo.jpg]]
+
