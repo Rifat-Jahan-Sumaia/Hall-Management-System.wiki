@@ -22,7 +22,9 @@ Jahangirnagar University, Bangladesh
 
 ## Academia - Class and Exam Tracking System
 
-**Academia** is an academic management system designed to simplify administrative and teaching tasks in educational institutions. Its purpose is to help department heads and faculty members work more efficiently by providing tools for tracking course progress, managing assignments, monitoring performance, generating reports, and offering AI-driven workflow suggestions.
+**The Hall Management System (HMS)**is a comprehensive software solution developed to efficiently manage student accommodations, hall-related activities, financial transactions, events, and various administrative operations within an educational or institutional setting.
+
+The system is designed to serve multiple user groups—students, staff, and administrators—by providing role-specific functionalities tailored to their responsibilities and access levels. HMS ensures secure, transparent, and streamlined operations, promoting better resource management and improved user experience.
 
 ## Key Features
 
