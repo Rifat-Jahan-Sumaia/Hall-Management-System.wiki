@@ -20,7 +20,7 @@ Jahangirnagar University, Bangladesh
 
 # Overview of the project
 
-## Academia - Class and Exam Tracking System
+##HallMate – Integrated Hall Management and Allocation System
 
 **The Hall Management System (HMS)**is a comprehensive software solution developed to efficiently manage student accommodations, hall-related activities, financial transactions, events, and various administrative operations within an educational or institutional setting.
 
@@ -28,8 +28,11 @@ The system is designed to serve multiple user groups—students, staff, and admi
 
 ## Key Features
 
-### 1. Semester Progress Tracking (Chairman)
-The department chairman can monitor how courses are progressing in real-time with percentage-based progress indicators. This feature helps in ensuring that courses are moving forward at the expected pace.
+### 1. Room Allotment and Management
+
+* Students can request room allotment and room changes.
+* View assigned rooms and check availability of rooms with pricing details.
+* Staff and Admin can manage room availability and pricing.
 
 ### 2. Assign Exam Committee
 The exam committee can allocate courses to teachers based on their skills and availability. This ensures that the right teachers are assigned to the appropriate courses, improving course management efficiency.
