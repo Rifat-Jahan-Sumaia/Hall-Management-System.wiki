@@ -21,7 +21,7 @@ Jahangirnagar University, Bangladesh
 
 ## HallMate – Integrated Hall Management and Allocation System
 
-**The Hall Management System (HMS)**is a comprehensive software solution developed to efficiently manage student accommodations, hall-related activities, financial transactions, events, and various administrative operations within an educational or institutional setting.
+The Hall Management System (HMS) is a comprehensive software solution developed to efficiently manage student accommodations, hall-related activities, financial transactions, events, and various administrative operations within an educational or institutional setting.
 
 The system is designed to serve multiple user groups—students, staff, and administrators—by providing role-specific functionalities tailored to their responsibilities and access levels. HMS ensures secure, transparent, and streamlined operations, promoting better resource management and improved user experience.
 
@@ -73,6 +73,7 @@ The system is designed to serve multiple user groups—students, staff, and admi
 [[assets/UI_1.png]]
 This is the student dashboard.
 
+<<<<<<< HEAD
 [[assets/UI_2.png]]
 This is the student fee module page.
 
@@ -81,6 +82,9 @@ This is the student room module page.
 [[assets/event.png]]
 
 # Hall/Hostel Management System – Functional Usage
+=======
+# Usage
+>>>>>>> 89f59471d6868204ed5b0a8505fe7555fac9ba69
 
 ## 1. Login
 - **Trigger:** User enters email/ID and password.  
