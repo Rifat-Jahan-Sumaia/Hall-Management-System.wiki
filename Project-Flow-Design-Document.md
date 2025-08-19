@@ -26,47 +26,45 @@ Jahangirnagar University, Bangladesh
 
 The system is designed to serve multiple user groups—students, staff, and administrators—by providing role-specific functionalities tailored to their responsibilities and access levels. HMS ensures secure, transparent, and streamlined operations, promoting better resource management and improved user experience.
 
-## Key Features
+# Hostel Management System - Key Features
+
+---
+
+## 🗝️ Key Features of Hostel Management System
 
 ### 1. Room Allotment and Management
 
-* Students can request room allotment and room changes.
-* View assigned rooms and check availability of rooms with pricing details.
-* Staff and Admin can manage room availability and pricing.
+- Students can request room allotment and room changes.  
+- View assigned rooms and check availability of rooms with pricing details.  
+- Staff and Admin can manage room availability and pricing.
 
-### 2. Assign Exam Committee
-The exam committee can allocate courses to teachers based on their skills and availability. This ensures that the right teachers are assigned to the appropriate courses, improving course management efficiency.
+### 2. Fee Management
 
-### 3. Performance Tracking (Chairman)
-Allows the chairman to evaluate the performance of teachers and courses, ensuring quality education is being delivered consistently across the department.
+- Students can view due fees, pay hall fees, and receive payment reminders.  
+- Purchase coupons for payments.  
+- System verifies funds and confirms payments.  
+- Admin can calculate fees and track payments.
 
-### 4. Course Assignment (Exam Committee)
-Teachers are assigned to courses, and they receive automatic notifications. Real-time dashboard updates reflect their assigned responsibilities, keeping everyone informed.
+### 3. Event Management
 
-### 5. Semester Progress Overview (Exam Committee)
-Provides a summary of the progress of all courses, helping exam committees ensure that courses are advancing as planned.
+- Students can register for events, participate, and report issues.  
+- Admin manages event registrations and reviews results.
 
-### 6. Teacher's Dashboard
-A personalized dashboard where teachers can access their schedules, events, and academic calendar, helping them stay organized and on top of their tasks.
+### 4. Hall Transfer and Clearance
 
-### 7. Class and Tutorial Overview
-Enables teachers to keep track of their classes and tutorials, ensuring alignment with the course objectives and planned lessons.
+- Students can request hall transfers and submit clearance forms.
 
-### 8. Kanban Workflow (Teacher)
-A visual task management tool that helps teachers organize and track the progress of their activities through a Kanban board, streamlining task management.
+### 5. Budgeting and Expense Tracking
 
-### 9. AI Workflow Suggestions
-AI-powered suggestions assist teachers in prioritizing and completing pending tasks more efficiently, helping them stay productive.
+- Draft budgets and view previous budgets.  
+- Admin tracks overall expenses and budget management.
 
-### 10. Performance Tracking (Teacher)
-Teachers can visualize their performance using charts that compare their progress with expected goals, helping them identify areas for improvement.
+### 6. User Profiles and Authentication
 
-### 11. Report Generation (Teacher)
-Automatically generates detailed reports on teacher performance, with AI-driven insights and suggestions for improvement, simplifying report creation.
+- Login and dashboard access for Students, Staff, and Admin.  
+- Profile management and secure logout.
 
-### 12. Messaging System
-A communication tool that fosters collaboration between faculty members, exam committees, and administrators, enhancing teamwork and information sharing.
-
+---
 ![Kanban Board](resources/images/kanban.jpg)
 # Project Flow Screen and Flow
 ![Project Flow Teacher](resources/images/project_flow.png "Project Flow from Teacher's Perspective")
