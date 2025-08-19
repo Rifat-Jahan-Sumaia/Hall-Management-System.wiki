@@ -75,7 +75,7 @@ The system is designed to serve multiple user groups—students, staff, and admi
 [[assets/UI.png]]
 This is the Dashboard for the chairman of the department to see an overview of the all active semesters in the department.
 
-# Hall/Hostel Management System – Functional Flows
+# Usage
 
 ## 1. Login
 - **Trigger:** User enters email/ID and password.  
