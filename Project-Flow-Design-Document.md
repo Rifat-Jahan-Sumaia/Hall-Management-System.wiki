@@ -25,11 +25,11 @@ The Hall Management System (HMS) is a comprehensive software solution developed 
 
 The system is designed to serve multiple user groups—students, staff, and administrators—by providing role-specific functionalities tailored to their responsibilities and access levels. HMS ensures secure, transparent, and streamlined operations, promoting better resource management and improved user experience.
 
-# Hostel Management System - Key Features
+# Hall Management System - Key Features
 
 ---
 
-## 🗝️ Key Features of Hostel Management System
+## 🗝️ Key Features of Hall Management System
 
 ### 1. Room Allotment and Management
 
